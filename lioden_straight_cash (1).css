@@ -1,0 +1,152 @@
+/* LIODEN SALES CAVE — STRAIGHT CASH
+   Emerald green, money motifs, gold accents.
+   Paste into your Lioden CSS field or host as a .css file.
+*/
+
+:root {
+  --cash-black: #07130c;
+  --cash-deep: #0d2416;
+  --cash-green: #123d25;
+  --cash-emerald: #176b3a;
+  --cash-bright: #35a85b;
+  --cash-mint: #b8f0c8;
+  --cash-gold: #d6b34b;
+  --cash-cream: #f0e8c9;
+}
+
+body {
+  background-color: var(--cash-black);
+  color: var(--cash-cream);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#container {
+  background: var(--cash-deep);
+  border: 3px solid var(--cash-gold);
+  border-radius: 12px;
+  box-shadow: 0 0 22px rgba(53, 168, 91, .18);
+}
+
+#header {
+  background: linear-gradient(135deg, #07130c, #176b3a, #0d2416);
+  border-bottom: 3px solid var(--cash-gold);
+}
+
+#header:after {
+  content: "  ✦  CASH • CUBS • COINS  ✦";
+  display: block;
+  padding: 8px;
+  color: var(--cash-gold);
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+#main, .navbar {
+  background: #123d25;
+  border-color: var(--cash-gold);
+}
+
+.navbar a, #main a {
+  color: var(--cash-mint) !important;
+  font-weight: bold;
+}
+
+.navbar a:hover, #main a:hover {
+  color: #ffffff !important;
+  text-shadow: 0 0 7px var(--cash-bright);
+}
+
+#content {
+  background: #0d2416;
+  border: 2px solid #287a48;
+  border-radius: 9px;
+  padding: 14px;
+}
+
+h1, h2, h3, h4 {
+  color: var(--cash-gold);
+  font-family: Georgia, "Times New Roman", serif;
+  text-shadow: 1px 2px 3px #000;
+}
+
+a {
+  color: #69d88b;
+}
+
+a:hover {
+  color: #f2d875;
+}
+
+table {
+  background: #102d1b;
+  border: 1px solid var(--cash-gold);
+  color: var(--cash-cream);
+}
+
+th {
+  background: #176b3a;
+  color: #fff1b8;
+  border: 1px solid var(--cash-gold);
+}
+
+td {
+  background: #102d1b;
+  border: 1px solid #287a48;
+}
+
+.feature, .cave-grid, .left, .right {
+  background-color: #123d25;
+  border: 1px solid #8caa61;
+  border-radius: 7px;
+}
+
+button, input[type="submit"], input[type="button"] {
+  background: linear-gradient(135deg, #176b3a, #0d2416);
+  color: #fff1b8;
+  border: 2px solid var(--cash-gold);
+  border-radius: 6px;
+  font-weight: bold;
+  padding: 6px 12px;
+}
+
+button:hover, input[type="submit"]:hover, input[type="button"]:hover {
+  background: #287a48;
+  box-shadow: 0 0 8px rgba(214, 179, 75, .5);
+}
+
+input, select, textarea {
+  background: #07130c;
+  color: var(--cash-cream);
+  border: 1px solid #8caa61;
+  border-radius: 4px;
+}
+
+#footer {
+  background: #07130c;
+  color: #b8f0c8;
+  border-top: 2px solid var(--cash-gold);
+  padding: 10px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--cash-gold);
+}
+
+/* Decorative cash-style labels */
+#content h2:before {
+  content: "＄ ";
+  color: var(--cash-bright);
+}
+
+#content h2:after {
+  content: " ＄";
+  color: var(--cash-bright);
+}
+
+/* Keep images and lion artwork neatly contained */
+img {
+  max-width: 100%;
+  height: auto;
+}
